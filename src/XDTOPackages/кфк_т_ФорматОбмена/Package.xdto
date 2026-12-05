@@ -8,70 +8,70 @@
 		<enumeration>Значение3</enumeration>
 	</valueType>
 	<objectType name="TestAccumulationRegisters">
-		<property xmlns:d3p1="http://v8.fsk.ru/kfk/test/1.0" name="document" type="d3p1:UUID" nillable="true"/>
-		<property name="identifier" nillable="true">
+		<property xmlns:d3p1="http://v8.fsk.ru/kfk/test/1.0" name="document" type="d3p1:UUID"/>
+		<property name="identifier">
 			<typeDef xsi:type="ValueType" base="xs:string" variety="Atomic" maxLength="36"/>
 		</property>
-		<property name="isActive" type="xs:boolean" nillable="true"/>
-		<property name="period" type="xs:dateTime" nillable="true"/>
-		<property name="value" type="xs:double" nillable="true"/>
+		<property name="isActive" type="xs:boolean"/>
+		<property name="period" type="xs:dateTime"/>
+		<property name="value" type="xs:double"/>
 	</objectType>
 	<objectType name="TestCatalogs">
-		<property name="comment" nillable="true">
+		<property name="comment">
 			<typeDef xsi:type="ValueType" base="xs:string" variety="Atomic" maxLength="256"/>
 		</property>
-		<property name="dateTime" type="xs:dateTime" nillable="true"/>
-		<property name="deleted" type="xs:boolean" nillable="true"/>
-		<property xmlns:d3p1="http://v8.fsk.ru/kfk/test/1.0" name="enumeration" type="d3p1:TestEnumerations" nillable="true"/>
-		<property xmlns:d3p1="http://v8.fsk.ru/kfk/test/1.0" name="id" type="d3p1:UUID" nillable="true"/>
-		<property name="isEnabled" type="xs:boolean" nillable="true"/>
-		<property name="name" nillable="true">
+		<property name="dateTime" type="xs:dateTime"/>
+		<property name="deleted" type="xs:boolean"/>
+		<property xmlns:d3p1="http://v8.fsk.ru/kfk/test/1.0" name="enumeration" type="d3p1:TestEnumerations"/>
+		<property xmlns:d3p1="http://v8.fsk.ru/kfk/test/1.0" name="id" type="d3p1:UUID"/>
+		<property name="isEnabled" type="xs:boolean"/>
+		<property name="name">
 			<typeDef xsi:type="ValueType" base="xs:string" variety="Atomic" maxLength="100"/>
 		</property>
-		<property name="number" type="xs:double" nillable="true"/>
-		<property name="predefinedDataName" type="xs:string" nillable="true"/>
-		<property xmlns:d3p1="http://v8.fsk.ru/kfk/test/1.0" name="tableRows" type="d3p1:TestCatalogs.TableRows" nillable="true"/>
+		<property name="number" type="xs:double"/>
+		<property name="predefinedDataName" type="xs:string"/>
+		<property xmlns:d3p1="http://v8.fsk.ru/kfk/test/1.0" name="tableRows" type="d3p1:TestCatalogs.TableRows"/>
 	</objectType>
 	<objectType name="TestCatalogs.TableRows">
 		<property xmlns:d3p1="http://v8.fsk.ru/kfk/test/1.0" name="row" type="d3p1:TestCatalogs.TableRows.Row" lowerBound="0" upperBound="-1"/>
 	</objectType>
 	<objectType name="TestCatalogs.TableRows.Row">
-		<property name="dateTime" type="xs:dateTime" nillable="true"/>
-		<property name="string" nillable="true">
+		<property name="dateTime" type="xs:dateTime"/>
+		<property name="string">
 			<typeDef xsi:type="ValueType" base="xs:string" variety="Atomic" maxLength="150"/>
 		</property>
 	</objectType>
 	<objectType name="TestDocuments">
-		<property name="comment" type="xs:string" nillable="true"/>
-		<property name="conducted" type="xs:boolean" nillable="true"/>
-		<property name="date" type="xs:dateTime" nillable="true"/>
-		<property name="deleted" type="xs:boolean" nillable="true"/>
-		<property xmlns:d3p1="http://v8.fsk.ru/kfk/test/1.0" name="id" type="d3p1:UUID" nillable="true"/>
-		<property name="number" nillable="true">
+		<property name="comment" type="xs:string"/>
+		<property name="conducted" type="xs:boolean"/>
+		<property name="date" type="xs:dateTime"/>
+		<property name="deleted" type="xs:boolean"/>
+		<property xmlns:d3p1="http://v8.fsk.ru/kfk/test/1.0" name="id" type="d3p1:UUID"/>
+		<property name="number">
 			<typeDef xsi:type="ValueType" base="xs:string" variety="Atomic" maxLength="9"/>
 		</property>
 	</objectType>
 	<objectType name="TestInformationRegisters">
-		<property name="comment" nillable="true">
+		<property name="comment">
 			<typeDef xsi:type="ValueType" base="xs:string" variety="Atomic" maxLength="256"/>
 		</property>
-		<property name="dateTime" type="xs:dateTime" nillable="true"/>
-		<property xmlns:d3p1="http://v8.fsk.ru/kfk/test/1.0" name="identifierId" type="d3p1:UUID" nillable="true"/>
-		<property name="isBoolean" type="xs:boolean" nillable="true"/>
-		<property name="number" type="xs:double" nillable="true"/>
-		<property name="period" type="xs:dateTime" nillable="true"/>
-		<property name="string" nillable="true">
+		<property name="dateTime" type="xs:dateTime"/>
+		<property xmlns:d3p1="http://v8.fsk.ru/kfk/test/1.0" name="identifierId" type="d3p1:UUID"/>
+		<property name="isBoolean" type="xs:boolean"/>
+		<property name="number" type="xs:double"/>
+		<property name="period" type="xs:dateTime"/>
+		<property name="string">
 			<typeDef xsi:type="ValueType" base="xs:string" variety="Atomic" maxLength="50"/>
 		</property>
-		<property xmlns:d3p1="http://v8.fsk.ru/kfk/test/1.0" name="testReferenceId" type="d3p1:UUID" nillable="true"/>
+		<property xmlns:d3p1="http://v8.fsk.ru/kfk/test/1.0" name="testReferenceId" type="d3p1:UUID"/>
 	</objectType>
 	<objectType name="TestInformationRegistersPR">
-		<property xmlns:d3p1="http://v8.fsk.ru/kfk/test/1.0" name="document" type="d3p1:UUID" nillable="true"/>
-		<property name="identifier" nillable="true">
+		<property xmlns:d3p1="http://v8.fsk.ru/kfk/test/1.0" name="document" type="d3p1:UUID"/>
+		<property name="identifier">
 			<typeDef xsi:type="ValueType" base="xs:string" variety="Atomic" maxLength="36"/>
 		</property>
-		<property name="isActive" type="xs:boolean" nillable="true"/>
-		<property name="period" type="xs:dateTime" nillable="true"/>
-		<property name="value" type="xs:double" nillable="true"/>
+		<property name="isActive" type="xs:boolean"/>
+		<property name="period" type="xs:dateTime"/>
+		<property name="value" type="xs:double"/>
 	</objectType>
 </package>
